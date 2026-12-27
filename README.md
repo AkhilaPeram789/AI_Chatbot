@@ -7,18 +7,25 @@ The application uses Ollama to run a local Large Language Model (LLM). It proces
 
 Key Features
 
-Runs an AI model locally using Ollama.
+Runs an AI model locally using Ollama
+
 Uploads and processes PDF documents.
+
 Extracts text from the syllabus.
+
 Splits documents into smaller chunks.
+
 Stores document information for retrieval.
+
 Answers questions based on syllabus content.
+
 Helps reduce incorrect or unrelated answers.
+
 Supports questions about technical concepts and definitions.
 
 Technologies Used
 
-Python
-Ollama
+Python,
+Ollama,
 Local Large Language Model (LLM)
 
